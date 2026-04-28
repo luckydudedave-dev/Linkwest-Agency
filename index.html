@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linkwest-Agency | Full Stack Web Developer in Nigeria</title>
+  <meta name="description" content="Linkwest is a full stack web developer in Nigeria who builds modern and responsive websites for businesses locally and worldwide." />
+  <meta name="keywords" content="web developer Nigeria, full stack developer Nigeria, frontend developer Nigeria, hire web developer Nigeria, Lagos developer, Abuja web developer" />
+  <meta name="author" content="Linkwest" />
+  <meta property="og:title" content="Linkwest-Agency | Full Stack Web Developer in Nigeria" />
+  <meta property="og:description" content="Linkwest is a full stack web developer in Nigeria who builds modern and responsive websites for businesses." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://linkwest-agency.dev/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+
+    <a href="#" class="nav-logo">
+      <img src="images/logo-img.png" alt="Linkwest Agency" />
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" onclick="toggleNav()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home" onclick="toggleNav()">Home</a>
+    <a href="#about" onclick="toggleNav()">About</a>
+    <a href="#projects" onclick="toggleNav()">Projects</a>
+    <a href="#contact" onclick="toggleNav()">Contact</a>
+  </div>
+
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-glow"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for freelance &amp; full-time roles
+        </div>
+
+        <h1 class="hero-name">
+          <span class="name-line">Linkwest</span>
+          <span class="name-line accent">Agency.</span>
+        </h1>
+
+        <p class="hero-title">Full Stack Web Developer <span class="location-tag">🇳🇬 Nigeria</span></p>
+
+        <p class="hero-tagline">
+          We build modern, responsive websites for businesses in Nigeria and worldwide — from sleek landing pages to complex web applications.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Projects Delivered</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="code-card">
+          <div class="code-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="code-filename">developer.js</span>
+          </div>
+          <pre class="code-body"><code><span class="kw">const</span> <span class="var">developer</span> = {
+  <span class="key">name</span>: <span class="str">"Fred Lott"</span>,
+  <span class="key">location</span>: <span class="str">"Nigeria 🇳🇬"</span>,
+  <span class="key">role</span>: <span class="str">"Full Stack Dev"</span>,
+  <span class="key">skills</span>: [
+    <span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JS"</span>,
+    <span class="str">"Node.js"</span>, <span class="str">"APIs"</span>
+  ],
+  <span class="key">available</span>: <span class="bool">true</span>
+};</code></pre>
+        </div>
+
+        <div class="floating-tag tag-1">React</div>
+        <div class="floating-tag tag-2">Node.js</div>   
+        <div class="floating-tag tag-3">MongoDB</div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about-section" id="about" aria-label="About Fred Lott">
+      <div class="container">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">Linkwest— Full Stack Web Developer, Based in Nigeria</h2>
+        
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a passionate full stack web developer based in Nigeria, dedicated to crafting high-quality digital experiences that help businesses grow online. With years of hands-on experience, I specialize in turning ideas into functional, fast, and beautiful web applications.
+            </p>
+            <p>
+              I believe great software isn't just about clean code — it's about solving real problems for real people. Every project I take on is treated with the same focus: build it right, build it fast, and build it to last.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight">
+                <span class="hi-icon"></span>
+                <span>Based in Nigeria</span>
+              </div>
+              <div class="highlight">
+                <span class="hi-icon"></span>
+                <span>3+ Years Experience</span>   
+              </div>
+              <div class="highlight">
+                <span class="hi-icon"></span>
+                <span>Open to Freelance &amp; Full-time</span>
+              </div>
+            </div>
+
+            <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+          </div>
+
+          <div class="about-image-wrap">
+            <div class="image-frame">
+              <img src="images/personal.pic.jpg" alt="Linkwest-Agency logo" class="profile-img" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills-section" aria-label="Skills">
+      <div class="container">
+        <span class="section-tag">What I Use</span>
+        <h2 class="section-title">Technologies I Work With</h2>
+        
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon"></div>
+            <h3>Frontend</h3>
+            <div class="skill-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>Responsive Design</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"></div>
+            <h3>Backend</h3>
+            <div class="skill-tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>REST APIs</span>
+              <span>MongoDB</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon"></div>
+            <h3>Tools</h3>
+            <div class="skill-tags">
+              <span>Git</span>
+              <span>VS Code</span>
+              <span>Chrome DevTools</span>
+              <span>Figma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects-section" id="projects" aria-label="Project Portfolio">
+      <div class="container">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Projects &amp; Builds</h2>
+        <p class="section-subtitle">Real-world applications built with modern web technologies.</p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="card-image">
+              <div class="card-img-fallback">
+                <img src="images/resturant.jpg" alt="">
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+              </div>
+              <h3 class="card-title">Canadian Restaurant Website</h3>
+              <p class="card-desc">
+                A polished restaurant website for a Canada-based dining experience, featuring menu browsing, reservations, and online ordering with local delivery support.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-image">
+              <div class="card-img-fallback">
+                <img src="images/wcm.png" alt="">
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">REST API</span>
+              </div>
+              <h3 class="card-title">World Cross Market</h3>
+              <p class="card-desc">
+                Today, World Cross Market stands as a trusted name in retail, combining the convenience of modern e-commerce with the reliability of physical store locations through our global partnership program.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-image">
+              <div class="card-img-fallback">
+                <img src="images/clothing.png" alt="">
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">PHP</span>
+              </div>
+              <h3 class="card-title">Clothing Store Booking System</h3>
+              <p class="card-desc">
+                A stylish clothing store booking system with appointment scheduling, inventory previews, and seamless checkout for fashion retail customers.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section class="testimonials-section" aria-label="Client Testimonials">
+      <div class="container">
+        <span class="section-tag">Client Feedback</span>
+        <h2 class="section-title">What Clients Say</h2>
+        <p class="section-subtitle">Trusted by businesses and entrepreneurs across Nigeria and beyond.</p>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-head">
+              <div class="testimonial-avatar">
+                <img src="images/testimonials 2.jpg" alt="Client profile photo" />
+              </div>
+              <div>
+                <p class="testimonial-name">Amina Yusuf</p>
+                <p class="testimonial-role">Founder, Boutique in Lagos</p>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Linkwest delivered our website quickly, and the final product exceeded expectations. His communication and attention to detail made the whole process effortless."
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-head">
+              <div class="testimonial-avatar">
+                <img src="images/testimonials 1 (1).jpg" alt="Client profile photo" />
+              </div>
+              <div>
+                <p class="testimonial-name">James Hayes</p>
+                <p class="testimonial-role">CEO, Tech Startup</p>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Working with Linkwest was seamless. The website is fast, reliable, and built exactly as requested — I highly recommend his services."
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-head">
+              <div class="testimonial-avatar">
+                <img src="images/testimonials 3.jpg" alt="Client profile photo" />
+              </div>
+              <div>
+                <p class="testimonial-name">Davide Ade</p>
+                <p class="testimonial-role">CEO, Real Estate Group</p>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "The website looks polished and performs beautifully on mobile. Linkwest development skills helped us launch faster than expected."
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOLUTIONS SECTION ===== -->
+    <section class="solutions-section" aria-label="Services">
+      <div class="container">
+        <span class="section-tag">What I Offer</span>
+        <h2 class="section-title">Solutions I Provide</h2>
+        <p class="section-subtitle">I help businesses and fintech companies build fast, scalable, and modern web solutions.</p>
+
+        <div class="solutions-grid">
+          <div class="solution-card">
+            <h3>Business Solutions</h3>
+            <p>
+              I build professional websites and web applications for businesses that want to grow online, attract customers, and increase sales.
+            </p>
+            <ul class="solution-list">
+              <li>✔ Business websites & landing pages</li>
+              <li>✔ E-commerce platforms</li>
+              <li>✔ Booking & service systems</li>
+              <li>✔ SEO-optimized websites</li>
+              <li>✔ Fast and mobile-friendly UI</li>
+            </ul>
+          </div>
+
+          <div class="solution-card">
+            <h3>Fintech Solutions</h3>
+            <p>
+              I develop secure and scalable fintech applications focused on performance, security, and seamless user experience.
+            </p>
+            <ul class="solution-list">
+              <li>✔ Payment integration (APIs)</li>
+              <li>✔ Wallet & transaction systems</li>
+              <li>✔ Dashboard & analytics interfaces</li>
+              <li>✔ Secure authentication systems</li>
+              <li>✔ API development & integration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section" id="contact" aria-label="Contact">
+      <div class="container">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Let's Build Something Together</h2>
+        <p class="section-subtitle">Based in Nigeria — available for projects worldwide.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>
+              Whether you need a landing page, a full web application, or API development — I'm here to help. Let's discuss your goals and build something great.
+            </p>
+
+            <div class="info-items">
+              <div class="info-item">
+                <span class="info-icon">📍</span>
+                <div>
+                  <strong>Location</strong>
+                  <span>Nigeria (Available Remotely)</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">📧</span>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:linkwestfredlott@gmail.com">linkwestfredlott@gmail.com</a>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">⏱</span>
+                <div>
+                  <strong>Response Time</strong>
+                  <span>Within 24 hours</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">💼</span>
+                <div>
+                  <strong>Availability</strong>
+                  <span>Open to freelance &amp; full-time</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+                <span class="error-msg">Please enter your name</span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+                <span class="error-msg">Please enter a valid email</span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+                <span class="error-msg">Please enter a subject</span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                <span class="error-msg">Please enter your message</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Message
+              </button>
+
+              <div class="form-status" id="formStatus"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2025 <strong>Linkwest</strong> — Full Stack Web Developer, Nigeria</p>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+
+
+
+  <!-- ===== WHATSAPP CHAT WIDGET ===== -->
+<div class="wa-widget" id="waWidget" aria-label="WhatsApp Chat">
+  
+  <!-- Bubble button -->
+  <button class="wa-bubble" id="waBubble" onclick="toggleWaChat()" aria-label="Open WhatsApp Chat">
+    <svg class="wa-icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.135.561 4.136 1.535 5.875L0 24l6.317-1.493A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.017-1.375l-.36-.214-3.73.881.896-3.649-.235-.376A9.818 9.818 0 012.182 12C2.182 6.58 6.58 2.182 12 2.182S21.818 6.58 21.818 12 17.42 21.818 12 21.818z"/>
+    </svg>
+    <svg class="wa-icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+      <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+    </svg>
+    <span class="wa-notification-dot" id="waNotifDot"></span>
+  </button>
+
+  <!-- Chat popup -->
+  <div class="wa-popup" id="waPopup" role="dialog" aria-modal="true" aria-label="Chat with Linkwest on WhatsApp">
+    <div class="wa-popup-header">
+      <div class="wa-avatar">
+        <img src="images/personal.pic.jpg" alt="Linkwest" />
+        <span class="wa-online-dot"></span>
+      </div>
+      <div class="wa-header-info">
+        <p class="wa-name">Linkwest Agency</p>
+        <p class="wa-status">Typically replies within minutes</p>
+      </div>
+      <button class="wa-close-btn" onclick="toggleWaChat()" aria-label="Close chat">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="wa-popup-body">
+      <div class="wa-date-stamp">Today</div>
+      <div class="wa-message-bubble" id="waMessageBubble">
+        <p id="waTypingText"></p>
+        <span class="wa-msg-time" id="waMsgTime"></span>
+      </div>
+    </div>
+
+    <div class="wa-popup-footer">
+      <input 
+        type="text" 
+        class="wa-input" 
+        id="waInput" 
+        placeholder="Type a message..." 
+        maxlength="300"
+        aria-label="Message to send"
+        onkeydown="handleWaKey(event)"
+      />
+      <button class="wa-send-btn" onclick="sendToWhatsApp()" aria-label="Send message on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+</div>
+<!-- ===== END WHATSAPP WIDGET ===== -->
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</body>
+</html>
